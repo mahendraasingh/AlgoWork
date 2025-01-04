@@ -1,0 +1,1 @@
+This project gave me a much deeper understanding of why software debouncing is necessary in embedded systems.
