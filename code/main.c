@@ -29,4 +29,10 @@ int main(void){
 	EXTI->FTSR |= (1 << 0);
 	EXTI->RTSR &= ~(1 << 0);
 
+	// Clear any Pending Interrupt
+	EXTI->PR = (1 << 0);
+
+	// Enable EXTI0 Interrupt
+	NVIC_EnableIRQ(EXTI0_IRQn);
+
 }
