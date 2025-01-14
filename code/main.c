@@ -39,4 +39,10 @@ int main(void){
 	SysTick->LOAD = 320000 - 1;
 	SysTick->VAL = 0;
 
+	// Processor Clock
+	SysTick->CTRL |= (1 << 2);
+
+	// Enable SysTick Interrupt
+	SysTick->CTRL |= (1 << 1);
+
 }
