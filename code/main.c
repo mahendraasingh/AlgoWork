@@ -45,4 +45,7 @@ int main(void){
 	// Enable SysTick Interrupt
 	SysTick->CTRL |= (1 << 1);
 
+	// Keep Counter Disabled
+	SysTick->CTRL &= ~(1 << 0);
+
 }
