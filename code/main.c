@@ -48,4 +48,8 @@ int main(void){
 	// Keep Counter Disabled
 	SysTick->CTRL &= ~(1 << 0);
 
+	while(1){
+
+	}
+
 }
